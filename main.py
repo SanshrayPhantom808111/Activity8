@@ -1,13 +1,13 @@
 from tkinter import *
 from tkinter import messagebox
-from PIL import Image, ImageTK
+from PIL import Image, ImageTk
 root = Tk()
 root.title("Denomination Counter")
 root.configure(bg="#0018d6")
 root.geometry("650x400")
 upload = Image.open("cash greedy cat.jpg")
 upload = upload.resize((300,300))
-image = ImageTK.PhotoImage(upload)
+image = ImageTk.PhotoImage(upload)
 label = Label(root, image=image, bg= "#757370")
 label.place(x=180, y=20)
 label1 = Label(root, text="Hey User! Welcome to Denomination Counter Application of CASH💰", bg="#2D9D98")
